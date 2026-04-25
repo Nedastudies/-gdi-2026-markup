@@ -1,0 +1,16 @@
+{
+  "name": "GDI 2026 Web Starter",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.live-preview"
+      ],
+      "settings": {
+        "livePreview.autoRefreshPreview": "On Changes to Saved Files",
+        "livePreview.showPreviewAttributes": true
+      }
+    }
+  },
+  "postCreateCommand": "echo 'Setup abgeschlossen. '"
+}
